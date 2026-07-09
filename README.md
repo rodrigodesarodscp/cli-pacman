@@ -1,5 +1,6 @@
 Personal project developed by Rodrigo de Sá Rodrigues.
-##Project description:
+
+## Project description:
 
 I wanted to review some basic concepts of C syntax and was bored so I develop this CLI pacman clone game.
 The game supports user input and a "AI" ghost (not really AI because the movement is random). 
